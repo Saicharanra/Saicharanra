@@ -66,9 +66,7 @@ currently: Building analytics dashboards
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4F46E5,50:7C3AED,100:9333EA"/>
-
 ## 🛠️ Tech Stack
-
 <table>
 <tr>
 <td width="20%" align="center"><b>Languages</b></td>
