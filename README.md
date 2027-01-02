@@ -13,9 +13,7 @@
 <a href="https://www.linkedin.com/in/veeramaneni-sai-charan-72ab1a214/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:saicharanrao775@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/Saicharanra"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
 <br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=Saicharanra&style=for-the-badge&color=7C3AED&label=PROFILE%20VIEWS"/>
 <img src="https://img.shields.io/github/followers/Saicharanra?style=for-the-badge&color=4F46E5&logo=github"/>
 <img src="https://img.shields.io/github/stars/Saicharanra?style=for-the-badge&color=9333EA&logo=github"/>
